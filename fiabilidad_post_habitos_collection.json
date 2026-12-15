@@ -1,0 +1,298 @@
+{
+  "info": {
+    "name": "Fiabilidad_POST_Habitos",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Hábito 1",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\": \"Leer 15 minutos\", \"descripcion\": \"Lectura rápida cada noche\", \"usuario_id\": \"4510175f-1a3b-4fef-b305-78c80d7067fb\", \"id_categoria\": \"14eb460b-1ede-40c4-a3e4-5db47af87ea7\", \"frecuencia_tipo\": \"diaria\", \"hora\": \"20:30\", \"dias_semana\": null, \"intervalo\": null}"
+        },
+        "url": {
+          "raw": "http://localhost:7117/api/Habito",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "7117",
+          "path": [
+            "api",
+            "Habito"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Hábito 2",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\": \"Respiración consciente\", \"descripcion\": \"Ejercicio cada cierto tiempo\", \"usuario_id\": \"4510175f-1a3b-4fef-b305-78c80d7067fb\", \"id_categoria\": \"14eb460b-1ede-40c4-a3e4-5db47af87ea7\", \"frecuencia_tipo\": \"por_hora\", \"hora\": \"08:00\", \"dias_semana\": null, \"intervalo\": 3}"
+        },
+        "url": {
+          "raw": "http://localhost:7117/api/Habito",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "7117",
+          "path": [
+            "api",
+            "Habito"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Hábito 3",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\": \"Hacer ejercicio\", \"descripcion\": \"Sesiones M, W y F\", \"usuario_id\": \"4510175f-1a3b-4fef-b305-78c80d7067fb\", \"id_categoria\": \"14eb460b-1ede-40c4-a3e4-5db47af87ea7\", \"frecuencia_tipo\": \"semanal\", \"hora\": null, \"dias_semana\": [\"1\", \"3\", \"5\"], \"intervalo\": null}"
+        },
+        "url": {
+          "raw": "http://localhost:7117/api/Habito",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "7117",
+          "path": [
+            "api",
+            "Habito"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Hábito 4",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\": \"Escribir diario\", \"descripcion\": \"Registrar pensamientos antes de dormir\", \"usuario_id\": \"4510175f-1a3b-4fef-b305-78c80d7067fb\", \"id_categoria\": \"14eb460b-1ede-40c4-a3e4-5db47af87ea7\", \"frecuencia_tipo\": \"diaria\", \"hora\": \"22:00\", \"dias_semana\": null, \"intervalo\": null}"
+        },
+        "url": {
+          "raw": "http://localhost:7117/api/Habito",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "7117",
+          "path": [
+            "api",
+            "Habito"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Hábito 5",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\": \"Estiramientos\", \"descripcion\": \"Cada 2 horas para mejorar postura\", \"usuario_id\": \"4510175f-1a3b-4fef-b305-78c80d7067fb\", \"id_categoria\": \"14eb460b-1ede-40c4-a3e4-5db47af87ea7\", \"frecuencia_tipo\": \"por_hora\", \"hora\": \"09:00\", \"dias_semana\": null, \"intervalo\": 2}"
+        },
+        "url": {
+          "raw": "http://localhost:7117/api/Habito",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "7117",
+          "path": [
+            "api",
+            "Habito"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Hábito 6",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\": \"Practicar guitarra\", \"descripcion\": \"Dos veces por semana\", \"usuario_id\": \"4510175f-1a3b-4fef-b305-78c80d7067fb\", \"id_categoria\": \"14eb460b-1ede-40c4-a3e4-5db47af87ea7\", \"frecuencia_tipo\": \"semanal\", \"hora\": null, \"dias_semana\": [\"2\", \"4\"], \"intervalo\": null}"
+        },
+        "url": {
+          "raw": "http://localhost:7117/api/Habito",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "7117",
+          "path": [
+            "api",
+            "Habito"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Hábito 7",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\": \"Tomar agua\", \"descripcion\": \"Primer hábito al despertar\", \"usuario_id\": \"4510175f-1a3b-4fef-b305-78c80d7067fb\", \"id_categoria\": \"14eb460b-1ede-40c4-a3e4-5db47af87ea7\", \"frecuencia_tipo\": \"diaria\", \"hora\": \"06:00\", \"dias_semana\": null, \"intervalo\": null}"
+        },
+        "url": {
+          "raw": "http://localhost:7117/api/Habito",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "7117",
+          "path": [
+            "api",
+            "Habito"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Hábito 8",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\": \"Pausas activas\", \"descripcion\": \"Moverse durante el trabajo\", \"usuario_id\": \"4510175f-1a3b-4fef-b305-78c80d7067fb\", \"id_categoria\": \"14eb460b-1ede-40c4-a3e4-5db47af87ea7\", \"frecuencia_tipo\": \"por_hora\", \"hora\": \"10:00\", \"dias_semana\": null, \"intervalo\": 4}"
+        },
+        "url": {
+          "raw": "http://localhost:7117/api/Habito",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "7117",
+          "path": [
+            "api",
+            "Habito"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Hábito 9",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\": \"Planificación semanal\", \"descripcion\": \"Organizar la próxima semana\", \"usuario_id\": \"4510175f-1a3b-4fef-b305-78c80d7067fb\", \"id_categoria\": \"14eb460b-1ede-40c4-a3e4-5db47af87ea7\", \"frecuencia_tipo\": \"semanal\", \"hora\": null, \"dias_semana\": [\"0\"], \"intervalo\": null}"
+        },
+        "url": {
+          "raw": "http://localhost:7117/api/Habito",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "7117",
+          "path": [
+            "api",
+            "Habito"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Hábito 10",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\": \"Agradecer el día\", \"descripcion\": \"Hábito para cerrar bien el día\", \"usuario_id\": \"4510175f-1a3b-4fef-b305-78c80d7067fb\", \"id_categoria\": \"14eb460b-1ede-40c4-a3e4-5db47af87ea7\", \"frecuencia_tipo\": \"diaria\", \"hora\": \"21:45\", \"dias_semana\": null, \"intervalo\": null}"
+        },
+        "url": {
+          "raw": "http://localhost:7117/api/Habito",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "7117",
+          "path": [
+            "api",
+            "Habito"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
